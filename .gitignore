@@ -1,0 +1,7 @@
+*.dSYM/
+output/
+.DS_Store
+*.o
+*.a
+*.so
+.git/
