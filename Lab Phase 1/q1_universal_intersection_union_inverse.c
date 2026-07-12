@@ -109,14 +109,13 @@ int main(){
 
     printf("}\n");
 
-    /* COMPLEMENT OF B */
+    /* Inverse OF B */
     printf("Inverse of B = { ");
     for (i = 0; i < nU; i++){
         int found = 0;
 
         for (j = 0; j < n2; j++){
-            if (U[i] == B[j])
-        {
+            if (U[i] == B[j]){
                 found = 1;
                 break;
             }
