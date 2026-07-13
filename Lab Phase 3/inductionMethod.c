@@ -13,7 +13,7 @@ int main()
     for (i = 1; i <= n; i++)
     {
         sum += i;
-        printf("Step %2d: 1 + 2 + ... + %2d = %d\n", i, i, sum);
+        printf("Step %-2d: 1 + 2 + ... + %-2d = %d\n", i, i, sum);
     }
 
     int formula_sum = n * (n + 1) / 2;
