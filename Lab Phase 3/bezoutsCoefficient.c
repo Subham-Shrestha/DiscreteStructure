@@ -33,7 +33,7 @@ int main()
         x2 = x0 - q * x1;
         y2 = y0 - q * y1;
 
-        printf("Coefficient : x = %d - %d*%d = %d, y = %d - %d*%d = %d\n", x0, q, x1, x2, y0, q, y1, y2);
+        printf("Coefficient : \n x = %d - %d*%d = %d, y = %d - %d*%d = %d\n", x0, q, x1, x2, y0, q, y1, y2);
 
         a = b;
         b = r;
