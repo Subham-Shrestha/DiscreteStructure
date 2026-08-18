@@ -1,16 +1,36 @@
 // WAP to geenrate first 10 terms of sequence using recurrence relation use fibonacci sequence and display the output
 #include <stdio.h>
 
-int main(){
-    int a = 0, b = 1, next;
-    printf("First 10 terms of Fibonacci sequence:\n");
-    printf("%d %d ", a, b);
-    for (int i = 3; i <= 10; i++){
-        next = a + b;
-        printf("%d ", next);
-        a = b;
-        b = next;
+// Recursive function
+int fibonacci(int n)
+{
+    if (n == 0)
+        return 0;
+
+    if (n == 1)
+        return 1;
+
+    return fibonacci(n - 1) + fibonacci(n - 2);
+}
+
+int main()
+{
+    printf("First 10 fibonacci : \n");
+
+    for (int i = 0; i < 10; i++)
+    {
+        int result = fibonacci(i);
+
+        if (i >= 2)
+        {
+            printf("F(%d) = F(%d) + F(%d) = %d\n",
+                   i, i - 1, i - 2, result);
+        }
+        else
+        {
+            printf("F(%d) = %d\n", i, result);
+        }
     }
-    printf("\n");
+
     return 0;
 }
