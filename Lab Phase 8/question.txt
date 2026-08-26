@@ -1,0 +1,1 @@
+WAP to construct minimum spanning tree of a connected weighted graph using Kruskal's algorithm. Show the edges selected and the total weight of the ms tree.
